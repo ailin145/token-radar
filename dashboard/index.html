@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar: pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the board</a>
+<main id="board" tabindex="-1" aria-busy="true"></main>
+<noscript>
+<p class="noscript">Token Radar ranks every pre-token protocol in the sealed DefiLlama snapshot of
+2026-11-14 by implied value: TVL times the category's live market multiple (the median
+market-cap-per-dollar-of-TVL of the live-token protocols in the same category, shrunk
+toward the snapshot's global median and clamped to 0.08–0.80), times a seven-day growth
+multiplier, a maturity multiplier and a chain-breadth multiplier. Enable JavaScript to
+use the board, the detail view and the filters.</p>
+</noscript>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
